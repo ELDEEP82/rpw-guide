@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل سوسة النخيل بالصوت</title>
+<meta name="claude:search" content="دليل صوتي مصوّر للفلاحين عن سوسة النخيل الحمراء. كل كارت فيه صورة، والفلاح يدوس عليها يسمع الشرح بالعامية المصرية. خمسة أقسام: الحشرة، الأعراض، الكشف بدري، الوقاية، والعلاج.">
+<meta name="description" content="دليل صوتي مصوّر للفلاحين عن سوسة النخيل الحمراء: دوس على الصورة واسمع.">
+<meta name="theme-color" content="#3b1f10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, plain, trustworthy — an extension officer talking to a farmer.
+   IDEA: the illustrated extension flash-card booklet: one picture, one message, tap and listen.
+   PICTURE: big real photo cards that breathe (slow zoom), a pulsing play disc, a live sound bar.
+   COLOUR+TYPE: date-brown ground, sand cards, palm green support, weevil red accent; Cairo 600–900.
+   LAYOUT: hero with listen-all, sticky section chips, card grid (2 on phone), sources footer. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f5eddf,#15100b);--card:light-dark(#fffaf1,#211a13);--ink:light-dark(#2a1a0e,#f3e8d6);
+--soft:light-dark(#6d5640,#bfae96);--brown:#3b1f10;--palm:light-dark(#2f5a35,#7fb486);--red:#c8321e;--sand:#f0d9a8;--line:light-dark(#e6d6bd,#3a2e22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 17px/1.6 Cairo,"Noto Kufi Arabic",Tahoma,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--brown);color:#fff4e2;position:relative;overflow:hidden}
+.hero .in{max-width:1180px;margin:auto;padding:28px max(5vw,16px) 30px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center}
+.kick{color:var(--sand);font-weight:700;font-size:16px;margin:0 0 6px}
+h1{font-weight:900;font-size:clamp(34px,6vw,54px);line-height:1.1;margin:0 0 12px;text-wrap:balance}
+.lead{font-size:19px;margin:0 0 20px;color:#f6e6cc;max-width:32ch}
+.big{display:inline-flex;align-items:center;gap:12px;border:0;border-radius:999px;background:var(--red);color:#fff;font-weight:800;font-size:20px;padding:14px 26px 14px 20px;min-height:60px;box-shadow:0 8px 24px #0005}
+.big .dot{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.big .dot svg{width:18px;height:18px;fill:var(--red)}
+.how{display:flex;gap:10px;align-items:center;margin-top:16px;color:var(--sand);font-size:16px}
+.how svg{width:30px;height:30px;flex:none}
+.heropic{position:relative;aspect-ratio:4/5;max-height:440px;justify-self:center;width:100%;max-width:360px;border-radius:26px;overflow:hidden;box-shadow:0 20px 50px #0008;border:4px solid #ffffff22}
+.heropic img{width:100%;height:100%;object-fit:cover;animation:kb 14s ease-in-out infinite alternate}
+.tag{position:absolute;bottom:12px;right:12px;left:12px;background:#000a;border-radius:14px;padding:8px 12px;font-size:15px;color:#fff}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-2%,2%)}}
+@media(max-width:700px){.hero .in{grid-template-columns:1fr;text-align:center}.lead{margin-inline:auto}.how{justify-content:center}.heropic{max-width:260px;order:-1}}
+</style>
+<header class="hero">
+  <div class="in">
+    <div>
+      <p class="kick">دليل الفلاح المصوّر بالصوت</p>
+      <h1>سوسة النخيل الحمراء: اعرفها واكشفها وعالجها</h1>
+      <p class="lead">دوس على أي صورة، وهتسمع الشرح بالمصري. مش محتاج تقرا.</p>
+      <button class="big" id="playAll" type="button"><span class="dot"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></span><span id="playAllTxt">اسمع الدليل كله</span></button>
+      <div class="how"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 26V10a3 3 0 0 1 6 0v12"/><path d="M26 20a3 3 0 0 1 6 0v4"/><path d="M32 22a3 3 0 0 1 6 0v8c0 7-5 12-12 12h-2c-5 0-8-3-10-7l-4-8a3 3 0 0 1 5-3l5 6"/></svg><span>صورة واحدة = نصيحة واحدة</span></div>
+    </div>
+    <div class="heropic"><img src="c01.webp" alt="سوسة النخيل الحمراء على جذع نخلة"><div class="tag">دي سوسة النخيل الحمراء</div></div>
+  </div>
+</header>
+
+<style>
+.chips{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.chips .in{max-width:1180px;margin:auto;display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px);scrollbar-width:none}
+.chip{flex:none;display:flex;align-items:center;gap:8px;border:2px solid var(--line);background:var(--card);border-radius:999px;padding:6px 16px 6px 10px;min-height:48px;font-weight:800;font-size:16px}
+.chip i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px}
+.chip.on{border-color:var(--red)}
+</style>
+<nav class="chips" aria-label="الأقسام"><div class="in" id="chips"></div></nav>
+
+<style>
+main{max-width:1180px;margin:auto;padding:8px max(5vw,16px) 40px}
+.sec{padding-top:26px;scroll-margin-top:76px}
+.sh{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.sh .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;color:#fff;font-size:24px;font-weight:900;flex:none}
+.sh h2{margin:0;font-size:clamp(26px,4vw,34px);font-weight:900;line-height:1.15}
+.sh p{margin:0;color:var(--soft);font-size:16px;flex-basis:100%;order:3}
+.secplay{margin-inline-start:auto;border:2px solid currentColor;background:transparent;border-radius:999px;padding:6px 16px;min-height:46px;font-weight:800;font-size:15px;display:flex;gap:8px;align-items:center}
+.secplay svg{width:14px;height:14px;fill:currentColor}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:10px}}
+.card{position:relative;border:0;padding:0;text-align:start;background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 2px 0 var(--line),0 6px 18px #0000001a;display:flex;flex-direction:column;transition:transform .2s}
+.card:active{transform:scale(.98)}
+.ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:#2a1a0e}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 6s ease-out}
+.card:hover .ph img,.card.play .ph img{transform:scale(1.12)}
+.card.play .ph img{animation:kb 9s ease-in-out infinite alternate}
+.num{position:absolute;top:10px;right:10px;background:#000b;color:#fff;border-radius:12px;min-width:34px;height:34px;display:grid;place-items:center;font-weight:900;font-size:16px;padding:0 8px}
+.disc{position:absolute;left:12px;bottom:12px;width:58px;height:58px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 6px 16px #0006}
+.disc::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid #ffffffaa;animation:pulse 2.4s ease-out infinite}
+.disc svg{width:22px;height:22px;fill:#fff;position:relative}
+.card.play .disc{background:var(--palm)}
+.bars{display:none;gap:3px;align-items:end;height:22px}
+.bars b{width:4px;background:#fff;border-radius:2px;animation:eq .9s ease-in-out infinite}
+.bars b:nth-child(2){animation-delay:-.3s}.bars b:nth-child(3){animation-delay:-.6s}.bars b:nth-child(4){animation-delay:-.45s}
+.card.play .bars{display:flex}.card.play .disc svg{display:none}
+@keyframes eq{0%,100%{height:5px}50%{height:22px}}
+@keyframes pulse{0%{transform:scale(.9);opacity:1}100%{transform:scale(1.35);opacity:0}}
+.prog{position:absolute;bottom:0;right:0;height:5px;background:var(--sand);width:0}
+.cap{padding:10px 12px 12px}
+.cap h3{margin:0;font-size:18px;font-weight:800;line-height:1.3}
+.cap p{margin:6px 0 0;font-size:15px;color:var(--soft);display:none;line-height:1.55}
+.card.play .cap p,.card.done .cap p{display:block}
+.card.done .num{background:var(--palm)}
+@media(max-width:520px){.cap h3{font-size:16px}.disc{width:48px;height:48px}.disc svg{width:18px;height:18px}}
+</style>
+<main id="main"></main>
+
+<style>
+.bar{position:fixed;inset-inline:0;bottom:0;z-index:9;background:var(--brown);color:#fff;transform:translateY(110%);transition:transform .25s;box-shadow:0 -6px 20px #0005}
+.bar.show{transform:none}
+.bar .in{max-width:1180px;margin:auto;display:flex;align-items:center;gap:12px;padding:10px max(5vw,16px)}
+.bar img{width:46px;height:46px;border-radius:10px;object-fit:cover;flex:none}
+.bar .t{flex:1;font-weight:800;font-size:16px;line-height:1.3}
+.bar .t small{display:block;color:var(--sand);font-weight:600;font-size:13px}
+.bar button{width:48px;height:48px;border-radius:50%;border:2px solid #ffffff55;background:transparent;display:grid;place-items:center;flex:none}
+.bar svg{width:20px;height:20px;fill:#fff}
+.note{position:fixed;top:12px;inset-inline:12px;margin:auto;max-width:460px;background:#000d;color:#fff;border-radius:14px;padding:10px 14px;font-size:15px;z-index:20;display:none;text-align:center}
+</style>
+<div class="bar" id="bar" aria-live="polite"><div class="in">
+  <img id="barImg" alt="">
+  <div class="t"><span id="barT"></span><small id="barS"></small></div>
+  <button type="button" id="barPrev" aria-label="اللي قبله"><svg viewBox="0 0 24 24"><path d="M8 6h2v12H8zM11 12l9-6v12z" transform="matrix(-1 0 0 1 24 0)"/></svg></button>
+  <button type="button" id="barPlay" aria-label="إيقاف أو تشغيل"><svg viewBox="0 0 24 24" id="barIc"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
+  <button type="button" id="barNext" aria-label="اللي بعده"><svg viewBox="0 0 24 24"><path d="M8 6h2v12H8zM11 12l9-6v12z"/></svg></button>
+</div></div>
+<div class="note" id="note"></div>
+
+<style>
+footer{background:var(--brown);color:#f3e2c6;padding:30px max(5vw,16px) 110px}
+footer .in{max-width:1180px;margin:auto;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+footer h4{margin:0 0 6px;color:var(--sand);font-size:17px}
+footer p{margin:0;font-size:15px;line-height:1.7}
+</style>
+<footer><div class="in">
+  <div><h4>أهم حاجة</h4><p>اكشف بدري وعالج صح. أي شك في نخلة، كلّم المهندس الزراعي أو الإرشاد الزراعي أو مديرية الزراعة اللي تبعك.</p></div>
+  <div><h4>المعلومات دي منين؟</h4><p>من إرشادات الحملة القومية لمكافحة سوسة النخيل الحمراء (معهد بحوث وقاية النباتات، وزارة الزراعة)، وأدلّة منظمة الأغذية والزراعة (FAO) عن سوسة النخيل في مصر.</p></div>
+  <div><h4>المبيدات</h4><p>الدليل ده مش بيذكر أسماء مبيدات ولا جرعات. استخدم بس المبيدات اللي بتوصي بيها وزارة الزراعة في السنة دي، وبالتركيز المكتوب.</p></div>
+</div></footer>
+
+<script>
+{
+const SECS=[
+ {k:'know',n:'اعرف الحشرة',d:'شكلها، ويرقتها، وبتدخل النخلة منين.',c:'#7a3b1d',i:'١'},
+ {k:'signs',n:'علامات الإصابة',d:'إزاي تعرف إن النخلة مصابة.',c:'#c8321e',i:'٢'},
+ {k:'detect',n:'اكشف بدري',d:'الفحص الدوري والمصايد قبل ما المشكلة تكبر.',c:'#b8860b',i:'٣'},
+ {k:'prevent',n:'الوقاية',d:'إزاي تحمي نخلك من الأول.',c:'#2f5a35',i:'٤'},
+ {k:'treat',n:'العلاج والأمان',d:'الحقن والرش والمبيد الصح، واحمي نفسك.',c:'#1f4e6b',i:'٥'}];
+const CARDS=[{"id":"c01","s":"know","t":"إيه هي السوسة؟","say":"سوسة النخيل الحمرا خنفسة لونها أحمر بني، طولها حوالي تلاتة سنتيمتر، وليها خرطوم طويل. ودي من أخطر الآفات اللي بتضرب النخل."},{"id":"c02","s":"know","t":"اليرقة هي الخطر","say":"الضرر الحقيقي بييجي من اليرقة. دودة بيضا ملهاش رجلين وراسها بني، بتعيش جوّه الجذع وبتاكله من جوّه، والنخلة تفضل باينة سليمة من برّه."},{"id":"c03","s":"know","t":"دورة حياتها جوّه النخلة","say":"الأنتى بتحط بيضها في أي جرح في النخلة. البيض بيفقس يرقات، واليرقة بتعمل شرنقة من الليف، وتطلع منها حشرة كاملة. وكل ده بيحصل جوّه النخلة."},{"id":"c04","s":"know","t":"بتدخل منين؟","say":"السوسة بتدخل من الجروح: مكان فصل الفسايل، وقطع الجريد، وأي شق في الجذع. وبتنتقل لما بننقل فسايل مصابة من مكان لمكان."},{"id":"c05","s":"signs","t":"سايل بني ريحته وحشة","say":"أول علامة: سايل بني لزج بيخرج من الجذع، وريحته وحشة زي الحاجة المتخمّرة."},{"id":"c06","s":"signs","t":"نشارة مبلولة وخروم","say":"تاني علامة: نشارة خشب مبلولة ومعجّنة حوالين مكان الإصابة، وخروم في الجذع أو عند قواعد الجريد."},{"id":"c07","s":"signs","t":"اصفرار سعف القلب","say":"تالت علامة: سعف القلب في نص النخلة يصفرّ وينشف."},{"id":"c08","s":"signs","t":"الجريد بيتدلدل والراس بتقع","say":"ولو الإصابة اتسابت، الجريد يتدلدل لتحت، وراس النخلة ممكن تقع والنخلة كلها تنكسر."},{"id":"c09","s":"signs","t":"النخل الصغير أكتر عُرضة","say":"خلّي بالك: النخل الصغير، اللي أقل من عشر سنين، هو الأكتر إصابة. افحصه أكتر."},{"id":"c10","s":"detect","t":"افحص كل شهر","say":"لِف على نخلك مرة في الشهر على الأقل، وافحص كل نخلة من تحت لفوق، خصوصًا قواعد الجريد ومكان الفسايل."},{"id":"c11","s":"detect","t":"اسمع الجذع","say":"قرّب ودنك من الجذع في وقت هادي. ساعات بتسمع صوت قرض اليرقات وهي بتاكل جوّه."},{"id":"c12","s":"detect","t":"مصايد الفرمون","say":"حُط مصايد الفرمون في الغيط. بتجذب الحشرة الكاملة، وبتعرّفك لو في سوسة في المنطقة قبل ما تكبر المشكلة."},{"id":"c13","s":"detect","t":"رقّم وسجّل","say":"رقّم نخلك، وسجّل كل نخلة مصابة أو متعالجة في كشكول، علشان تتابعها وماتنساش حاجة."},{"id":"c14","s":"prevent","t":"التقليم الصح","say":"قلّم النخل في ديسمبر ويناير، وسيب من خمستاشر لعشرين سنتيمتر من قواعد الجريد، علشان ماتعملش جروح قريبة من الجذع."},{"id":"c15","s":"prevent","t":"اقفل الجروح على طول","say":"بعد فصل الفسايل أو التقليم، رُش أو عفّر مكان القطع على طول بالمبيد الموصى بيه، قبل ما السوسة تلاقيه."},{"id":"c16","s":"prevent","t":"اغمر الفسيلة قبل الزراعة","say":"الفسيلة الجديدة تتغمر في محلول المبيد الموصى بيه من ربع ساعة لتلت ساعة قبل ما تزرعها."},{"id":"c17","s":"prevent","t":"الري والسماد بحساب","say":"ماتزوّدش الري ولا السماد الأزوتي عن اللازم، لأن الزيادة بتزوّد الإصابة بالسوسة."},{"id":"c18","s":"prevent","t":"ماتنقلش فسايل مصابة","say":"ماتنقلش فسايل من مكان مصاب، واشتري الفسايل من مصدر موثوق. فسيلة واحدة مصابة ممكن تنقل السوسة لغيطك كله."},{"id":"c19","s":"prevent","t":"نضّف الغيط","say":"شيل النخل المهمل، والهيش، وبقايا الجذوع المقطوعة من الغيط، لأنها بيت للسوسة."},{"id":"c20","s":"treat","t":"حقن الجذع","say":"لو الإصابة في الجذع: اعمل من خمسة لسبعة خروم مايلة حوالين مكان الإفراز، على بُعد خمستاشر لعشرين سنتيمتر منه. املاها بمحلول المبيد الموصى بيه، واقفلها بالأسمنت أو الليف."},{"id":"c21","s":"treat","t":"تابع بعد أسبوعين","say":"بعد أسبوعين لتلات أسابيع، الإفراز المفروض ينشف. لو لسه بيخرج، اعِد الحقن في أماكن جديدة."},{"id":"c22","s":"treat","t":"الفسايل والقمة","say":"الفسايل الصغيرة، والإصابة اللي في قمة النخلة، علاجها بالغمر أو الرش، مش بالحقن."},{"id":"c23","s":"treat","t":"الرش في مواعيده","say":"رُش النخل من فوق لتحت لحد ما الليف يتشبّع، في شهر مارس وشهر نوفمبر، وقت نشاط الحشرة."},{"id":"c24","s":"treat","t":"الإصابة الشديدة","say":"الإصابة الشديدة تتساب للفرق المتخصصة. ولو النخلة خلاص، تتشال وتتدفن صح، علشان السوسة ماتنتقلش لباقي النخل."},{"id":"c25","s":"treat","t":"المبيد الصح بس","say":"استخدم بس المبيدات اللي بتوصي بيها وزارة الزراعة كل سنة، وبالتركيز المظبوط. الزيادة بتأذي النخلة ومش بتفيد."},{"id":"c26","s":"treat","t":"احمي نفسك","say":"وانت بتتعامل مع المبيد، البس جوانتي وكمامة، وخلّي العيال والمواشي بعيد."},{"id":"c27","s":"treat","t":"شاكك؟ اسأل","say":"شُفت علامة من دول؟ ماتستناش. كلّم المهندس الزراعي أو الإرشاد الزراعي فورًا."}];
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const $=s=>document.querySelector(s);
+const PLAY='<path d="M7 4l13 8-13 8z"/>',PAUSE='<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>';
+$('#chips').innerHTML=SECS.map(s=>`<button class="chip" type="button" data-go="${s.k}"><i style="background:${s.c}">${s.i}</i>${s.n}</button>`).join('');
+$('#main').innerHTML=SECS.map(s=>{
+  const cs=CARDS.filter(c=>c.s===s.k);
+  return `<section class="sec" id="${s.k}"><div class="sh"><div class="ic" style="background:${s.c}">${s.i}</div><h2>${s.n}</h2>
+  <button class="secplay" type="button" data-sec="${s.k}" style="color:${s.c}"><svg viewBox="0 0 24 24">${PLAY}</svg>اسمع القسم</button><p>${s.d}</p></div>
+  <div class="grid">${cs.map(c=>{const n=CARDS.indexOf(c)+1;return `<button class="card" type="button" data-id="${c.id}" aria-label="${c.t}. دوس عشان تسمع">
+   <div class="ph"><img src="${c.id}.webp" alt="" loading="lazy"><span class="num">${AR(n)}</span>
+   <span class="disc"><svg viewBox="0 0 24 24">${PLAY}</svg><span class="bars"><b></b><b></b><b></b><b></b></span></span><span class="prog"></span></div>
+   <div class="cap"><h3>${c.t}</h3><p>${c.say}</p></div></button>`}).join('')}</div></section>`}).join('');
+
+const audio=new Audio();audio.preload='none';
+let queue=[],qi=-1,cur=null;
+const cardEl=id=>document.querySelector(`.card[data-id="${id}"]`);
+function note(t){const n=$('#note');n.textContent=t;n.style.display='block';clearTimeout(note.t);note.t=setTimeout(()=>n.style.display='none',3500)}
+function setUI(id,on){
+  document.querySelectorAll('.card.play').forEach(e=>e.classList.remove('play'));
+  if(!id)return;const el=cardEl(id);if(on&&el){el.classList.add('play')}
+}
+function play(id){
+  const c=CARDS.find(x=>x.id===id);if(!c)return;cur=c;
+  audio.src=`${id}.mp3`;
+  setUI(id,true);
+  const el=cardEl(id);el&&el.scrollIntoView({block:'nearest',behavior:'smooth'});
+  $('#barImg').src=`${id}.webp`;$('#barT').textContent=c.t;$('#barS').textContent=SECS.find(s=>s.k===c.s).n+' · '+AR(CARDS.indexOf(c)+1)+' من '+AR(CARDS.length);
+  $('#bar').classList.add('show');$('#barIc').innerHTML=PAUSE;
+  audio.play().catch(()=>{note('الصوت مش متاح دلوقتي. جرّب تاني بعد شوية.');stopUI()});
+}
+function stopUI(){setUI(null);$('#barIc').innerHTML=PLAY}
+function startQueue(ids,i=0){queue=ids;qi=i;play(queue[qi])}
+audio.addEventListener('timeupdate',()=>{if(!cur)return;const p=cardEl(cur.id)?.querySelector('.prog');if(p&&audio.duration)p.style.width=(audio.currentTime/audio.duration*100)+'%'});
+audio.addEventListener('ended',()=>{
+  if(cur){const el=cardEl(cur.id);el&&el.classList.add('done');try{const d=JSON.parse(localStorage.getItem('rpw_done')||'[]');if(!d.includes(cur.id)){d.push(cur.id);localStorage.setItem('rpw_done',JSON.stringify(d))}}catch(e){}}
+  if(queue.length&&qi<queue.length-1){qi++;setTimeout(()=>play(queue[qi]),700)}else{stopUI();queue=[];$('#playAllTxt').textContent='اسمع الدليل كله'}
+});
+audio.addEventListener('error',()=>{if(audio.src){note('الصوت مش متاح دلوقتي. جرّب تاني بعد شوية.');stopUI()}});
+document.addEventListener('click',e=>{
+  const card=e.target.closest('.card');
+  if(card){const id=card.dataset.id;
+    if(cur&&cur.id===id&&!audio.paused){audio.pause();stopUI();return}
+    queue=[];play(id);return}
+  const sp=e.target.closest('.secplay');if(sp){startQueue(CARDS.filter(c=>c.s===sp.dataset.sec).map(c=>c.id));return}
+  const ch=e.target.closest('.chip');if(ch){document.getElementById(ch.dataset.go).scrollIntoView({behavior:'smooth'});return}
+});
+$('#playAll').addEventListener('click',()=>{if(queue.length===CARDS.length&&!audio.paused){audio.pause();stopUI();$('#playAllTxt').textContent='كمّل الدليل';return}
+  if(queue.length===CARDS.length&&audio.paused&&qi>=0){play(queue[qi]);$('#playAllTxt').textContent='وقّف';return}
+  startQueue(CARDS.map(c=>c.id));$('#playAllTxt').textContent='وقّف'});
+$('#barPlay').addEventListener('click',()=>{if(!cur)return;if(audio.paused){audio.play().then(()=>{setUI(cur.id,true);$('#barIc').innerHTML=PAUSE}).catch(()=>{})}else{audio.pause();stopUI()}});
+function step(d){if(!cur)return;const ids=queue.length?queue:CARDS.map(c=>c.id);let i=ids.indexOf(cur.id)+d;if(i<0||i>=ids.length)return;if(queue.length){qi=i}play(ids[i])}
+$('#barNext').addEventListener('click',()=>step(1));$('#barPrev').addEventListener('click',()=>step(-1));
+try{JSON.parse(localStorage.getItem('rpw_done')||'[]').forEach(id=>cardEl(id)?.classList.add('done'))}catch(e){}
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.dataset.go===en.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('.sec').forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>
